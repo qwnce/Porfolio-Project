@@ -65,15 +65,27 @@ document.getElementById("calculateBud").addEventListener("click", () => {
 
     const determineBud = document.getElementById("determineBud");
 
+    window.speechSynthesis.cancel();
+    
     if (inTotal > expenseTotal){
         determineBud.textContent = "You are within Budget!";
+        const within = new SpeechSynthesisUtterance("You are within Budget!");
+        within.lang = "en-US";
+        window.speechSynthesis.speak(within);
     }
     else if (inTotal < expenseTotal) {
         determineBud.textContent = "You are over Budget!";
+        const over = new SpeechSynthesisUtterance("You are over Budget!");
+        over.lang = "en-US";
+        window.speechSynthesis.speak(over);
     }
     else if (inTotal == expenseTotal) {
         determineBud.textContent = "You have no remaining income.";
+        const none = new SpeechSynthesisUtterance("You have no remaining income.");
+        none.lang = "en-US";
+        window.speechSynthesis.speak(none);
     }
+
 
 });
 
