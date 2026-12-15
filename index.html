@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quintecential - Simple Budgeting App </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <blockquote>
+        <p> "Wealth consists not in having great possessions, but in having few wants." - Epictetus  </p>
+    </blockquote>
+    <h1> Monthly Income </h1>
+    <input type="number" id="monthlyIncome" name="monthlyIncome" placeholder="Enter monthly income..." required>
+    <button type="submit" id="addInButton" name="expenseName"> Add Income </button>
+
+    <h2> Add Expense </h2>
+    <label for="expenseName"> Name: </label>
+    <input type="text" id="expenseName" name="expenseName" placeholder="Enter name of expense..." required>
+
+
+    <label for="expenseAmount"> Amount ($): </label>
+    <input type="number" id="expenseAmount" name="expenseAmount" placeholder="Enter expense amount..." required>
+
+    <button type="submit" id="addExpButton" name="expenseName"> Add Expense </button>
+
+    <h2 id="listExpenses"> List of Expenses </h2>
+
+     <div id="expenseContainer"></div>
+
+    <button type="submit" id="calculateBud" name="calculateBud"> Calculate Budget </button>
+    <h2 id="totalHeading"> </h2>
+
+    <h3 id="displayTotal"> </h3>
+
+    <h2 id="determineBud"> </h2>
+
+    <footer> &copy; 2026 Quintecential. </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

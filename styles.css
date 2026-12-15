@@ -1,0 +1,15 @@
+body {
+    background-color: lightseagreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: blanchedalmond;
+    
+}
+
+button {
+    background-color: lightgray;
+    border-radius: 5px;
+}
+
+#calculateBud {
+    margin-top: 20px;
+}
